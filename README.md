@@ -4,7 +4,7 @@
 
 Gosto de entender como os ataques funcionam para saber detectar e impedir — e documento tudo em relatórios claros, do jeito que explico para meus alunos.
 
-🔎 **Aberta a oportunidades remotas:** Analista de Segurança / SOC · QA e Automação · Suporte de TI · Instrutora de tecnologia
+🔎 **Aberta a oportunidades remotas:** Analista de Segurança / SOC · Estágio em Segurança · QA e Automação de Testes · Suporte de TI
 
 ---
 
